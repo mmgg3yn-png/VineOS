@@ -20,5 +20,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "VineOS"
+rootProject.name = "Mi_Max Virtual"
 include(":app")
