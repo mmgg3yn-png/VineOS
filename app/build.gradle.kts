@@ -22,11 +22,11 @@ android {
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "com.hexadecinull.vineos"
+        applicationId = "com.mimax.virtual"
         minSdk = 26
         targetSdk = 37
         versionCode = 1
-        versionName = "0.1.0-alpha"
+        versionName = "0.2.0-alpha"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
