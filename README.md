@@ -1,9 +1,9 @@
 <div align="center">
 
-# 🌿 VineOS
+# Mi_Max Virtual
 
-**A free, open-source, ad-free Android-on-Android virtual machine.**
-Run a full isolated Android guest inside your existing device, with
+**Mi_Max Virtual — an Android-on-Android virtualization project based on the open-source VineOS codebase.**
+The fork retains upstream VineOS architecture and GPL-3.0 licensing. Planned fork work includes external USB storage. Run a full isolated Android guest inside your existing device, with
 **32-bit app support on arm64-only hardware** via QEMU user-mode emulation.
 
 [![VineOS Android CI](https://github.com/Hexadecinull/VineOS/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Hexadecinull/VineOS/actions/workflows/ci.yml)
@@ -227,5 +227,5 @@ VineOS is licensed under the GNU General Public License v3.0. See
 ---
 
 <div align="center">
-  <sub>Made with 🌿 by <a href="https://github.com/Hexadecinull">Hexadecinull</a> and contributors</sub>
+  <sub>Mi_Max Virtual fork maintained by mmgg3yn-png. Original VineOS project and upstream contributors: <a href="https://github.com/Hexadecinull/VineOS">Hexadecinull/VineOS</a>.</sub>
 </div>
